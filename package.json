@@ -1,0 +1,14 @@
+{
+  "name": "outertube",
+  "version": "0.1.0",
+  "description": "Outertube",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  }
+}
